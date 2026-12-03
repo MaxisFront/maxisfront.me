@@ -14,7 +14,7 @@ tags:
 categories:
   - WriteUps
 author: MaxisFront
-description: "VulnHub DC:2 Machine | Desafío creado por: DCAU | Serie: DC"
+description: "Máquina DC:2 de VulnHub | Desafío creado por: DCAU | Serie: DC"
 image: WordPress_Logo.png
 hideReadingTime: false
 ---

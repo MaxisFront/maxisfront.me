@@ -14,7 +14,7 @@ tags:
 categories:
   - WriteUps
 author: MaxisFront
-description: "HTB CCTV Machine | Desafío creado por: holdthefort"
+description: "Máquina CCTV de HTB | Desafío creado por: holdthefort"
 image: CCTV_Shield.png
 hideReadingTime: false
 ---

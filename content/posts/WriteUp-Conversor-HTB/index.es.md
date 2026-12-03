@@ -14,7 +14,7 @@ tags:
 categories:
   - WriteUps
 author: MaxisFront
-description: "HTB Conversor Machine | Desafío creado por: FisMatHack"
+description: "Máquina Conversor de HTB | Desafío creado por: FisMatHack"
 image: Conversor_Shield.png
 hideReadingTime: false
 ---

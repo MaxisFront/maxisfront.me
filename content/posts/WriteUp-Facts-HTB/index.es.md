@@ -16,7 +16,7 @@ tags:
 categories:
   - WriteUps
 author: MaxisFront
-description: "HTB Facts Machine | Desafío creado por: LazyTitan33"
+description: "Máquina Facts de HTB | Desafío creado por: LazyTitan33"
 image: Facts_Shield.png
 hideReadingTime: false
 ---
