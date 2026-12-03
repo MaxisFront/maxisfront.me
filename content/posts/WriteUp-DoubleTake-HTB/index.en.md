@@ -15,7 +15,7 @@ tags:
 categories:
 - WriteUps
 author: MaxisFront
-description: 'HTB''s DoubleTake Machine | Challenge created by: TheCyberGeek'
+description: 'HTB DoubleTake Machine | Challenge made by: TheCyberGeek'
 image: DoubleTake_Shield.png
 hideReadingTime: false
 ---
