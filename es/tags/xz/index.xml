@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Xz on MaxisFront</title><link>https://maxisfront.me/es/tags/xz/</link><description>Recent content in Xz on MaxisFront</description><generator>Hugo</generator><language>es</language><lastBuildDate>Thu, 03 Dec 2026 14:40:32 -0600</lastBuildDate><atom:link href="https://maxisfront.me/es/tags/xz/index.xml" rel="self" type="application/rss+xml"/><item><title>WriteUp: DoubleTake | HTB</title><link>https://maxisfront.me/es/posts/writeup-doubletake-htb/</link><pubDate>Tue, 01 Dec 2026 00:00:00 -0600</pubDate><guid>https://maxisfront.me/es/posts/writeup-doubletake-htb/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;Todos los derechos reservados a la &lt;strong&gt;Hack The Box LTD&lt;/strong&gt;.&lt;/p&gt;
+&lt;/blockquote&gt;
+
+
+
+
+ 
+
+
+&lt;div class="flash mb-3"&gt;
+ &lt;blockquote&gt;
+&lt;p&gt;Resumen&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;ul&gt;
+&lt;li&gt;Explotación de la versión &lt;code&gt;10.6&lt;/code&gt; de &lt;code&gt;OpenSSH&lt;/code&gt; (&lt;code&gt;CVE-2026-123158&lt;/code&gt;).&lt;/li&gt;
+&lt;li&gt;Aprovechamiento de credenciales &lt;code&gt;web&lt;/code&gt; no aseguradas.&lt;/li&gt;
+&lt;li&gt;Aplicación de &lt;code&gt;Binary Replacing&lt;/code&gt; contra el comando &lt;code&gt;xz&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Aplicación de &lt;code&gt;Container Escape&lt;/code&gt; a través de &lt;code&gt;docker&lt;/code&gt; (&lt;code&gt;CVE-2026-41567&lt;/code&gt;)&lt;/li&gt;
+&lt;li&gt;Recomendaciones de seguridad para prevenir y mitigar las vulnerabilidades de esta máquina.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+
+
+
+&lt;h4 id="habilidades-empleadas"&gt;Habilidades Empleadas&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;Enumeración de puertos y servicios.&lt;/li&gt;
+&lt;li&gt;Uso de comandos básicos basados en GNU/Linux.&lt;/li&gt;
+&lt;li&gt;Aprovechamiento de un &lt;code&gt;Authentication Bypass&lt;/code&gt; a través de &lt;code&gt;SSH&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Localización de &lt;code&gt;Unsecured credentials&lt;/code&gt; y su decodificación mediante &lt;code&gt;base64&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Fabricación de una &lt;code&gt;reverse shell&lt;/code&gt; escrito en &lt;code&gt;C&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Sustitución del binario &lt;code&gt;XZ&lt;/code&gt; de la máquina víctima para obtener un &lt;code&gt;RCE&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4 id="herramientas-utilizadas"&gt;Herramientas Utilizadas&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;ping&lt;/li&gt;
+&lt;li&gt;Nmap&lt;/li&gt;
+&lt;li&gt;shh&lt;/li&gt;
+&lt;li&gt;python3&lt;/li&gt;
+&lt;li&gt;gcc&lt;/li&gt;
+&lt;li&gt;tar&lt;/li&gt;
+&lt;li&gt;nc&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;h2 id="escaneo-y-análisis-de-vulnerabilidades"&gt;Escaneo y Análisis de Vulnerabilidades&lt;/h2&gt;
+&lt;p&gt;La plataforma &lt;code&gt;HTB&lt;/code&gt; nos provee la &lt;code&gt;IP&lt;/code&gt; objetivo &lt;code&gt;10.129.192.159&lt;/code&gt;, dirección capaz de ser alcanzada conectándonos a través de la &lt;code&gt;VPN&lt;/code&gt; que nos asigna la plataforma.&lt;/p&gt;</description></item></channel></rss>
