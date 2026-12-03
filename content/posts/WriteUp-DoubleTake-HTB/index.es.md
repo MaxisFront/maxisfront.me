@@ -153,7 +153,7 @@ La vulnerabilidad depende de diversas configuraciones:
 
 La contraseña insertada debe ser mayor a `257 bytes` y menor a `1025 bytes`. Esto se debe a que `crypt()` permite cadenas no más largas que `256 bytes`, retornando `*` si la condición se rompe (_El mismo valor para las cuentas sin contraseña_). Por otro lado, `sshd` únicamente permite claves de máximo `1024 bytes` antes de declinarlas si son mayores.
 
-Como último punto, es de destacar que es comúnmente en infraestructuras `cloud`, una de las distribuciones más usadas son `Alpine` debido a ser profundamente ligera. Así pues, todas las imágenes de esta distribución para la nube tienen el usuario `alpine` creado por defecto sin una contraseña por defecto. He de aquí un potencial usuario para el servicio `SSH`.
+Como último punto, en infraestructuras `cloud` se suele utilizar la distribución `Alpine` debido a ser una imagen sumamente ligera. Así pues, todas sus imágenes enfocadas a `Cloud` tienen por defecto el usuario `alpine` (por defecto sin contraseña). He de aquí un potencial usuario para el servicio `SSH`.
 
 Generamos una contraseña dentro del rango permitido. Una herramienta útil es `Python`:
 
