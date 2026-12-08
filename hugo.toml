@@ -5,8 +5,6 @@ title = "MaxisFront"
 timeZone = "America/Mexico_City"
 enableRobotsTXT = true
 enableGitInfo = true
-defaultContentLanguage = "es"
-defaultContentLanguageInSubdir = true
 
 [module]
   [[module.imports]]
@@ -129,3 +127,9 @@ defaultContentLanguageInSubdir = true
   style = 'dracula'
   tabWidth = 4
   wrapperClass = 'highlight'
+
+[frontmatter]
+    lastmod = ["lastmod", "date"]
+  defaultContentLanguage = "es"
+  defaultContentLanguageInSubdir = true
+

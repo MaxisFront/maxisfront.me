@@ -1,6 +1,7 @@
 ---
 title: "WriteUp: Conversor | HTB"
 date: 2026-05-24
+lastmod: 2026-11-18
 draft: false
 tags:
   - HTB

@@ -1,6 +1,7 @@
 ---
 title: 'WriteUp: DC-1 | VulnHub'
 date: 2026-03-16
+lastmod: 2026-11-18
 draft: false
 tags:
   - VulnHub

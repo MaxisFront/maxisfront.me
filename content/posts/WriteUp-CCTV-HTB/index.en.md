@@ -1,6 +1,7 @@
 ---
 title: 'WriteUp: CCTV | HTB'
 date: 2026-07-19
+lasmod: 2026-07-19
 draft: false
 tags:
 - HTB

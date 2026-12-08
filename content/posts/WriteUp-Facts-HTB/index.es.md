@@ -1,7 +1,7 @@
 ---
-
 title: "WriteUp: Facts | HTB"
 date: 2026-07-11
+lastmod: 2026-07-15
 draft: false
 tags:
   - HTB

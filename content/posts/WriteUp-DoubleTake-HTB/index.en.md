@@ -1,6 +1,7 @@
 ---
 title: 'WriteUp: DoubleTake | HTB'
 date: 2026-12-01
+lastmod: 2026-12-05
 draft: false
 tags:
 - Linux

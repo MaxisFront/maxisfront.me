@@ -3,6 +3,7 @@ author: MaxisFront
 categories:
 - WriteUps
 date: 2026-05-24
+lastmod: 2026-11-18
 description: 'HTB Conversor Machine | Challenge made by: FisMatHack'
 draft: false
 hideReadingTime: false
