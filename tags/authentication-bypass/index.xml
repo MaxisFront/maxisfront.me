@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Authentication-Bypass on MaxisFront</title><link>https://maxisfront.me/tags/authentication-bypass/</link><description>Recent content in Authentication-Bypass on MaxisFront</description><generator>Hugo</generator><language>en</language><lastBuildDate>Sat, 05 Dec 2026 00:00:00 -0600</lastBuildDate><atom:link href="https://maxisfront.me/tags/authentication-bypass/index.xml" rel="self" type="application/rss+xml"/><item><title>WriteUp: DoubleTake | HTB</title><link>https://maxisfront.me/posts/writeup-doubletake-htb/</link><pubDate>Tue, 01 Dec 2026 00:00:00 -0600</pubDate><guid>https://maxisfront.me/posts/writeup-doubletake-htb/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;All rights reserved by &lt;strong&gt;Hack The Box LTD&lt;/strong&gt;.&lt;/p&gt;
+&lt;/blockquote&gt;
+
+
+
+
+ 
+
+
+&lt;div class="flash mb-3"&gt;
+ &lt;blockquote&gt;
+&lt;p&gt;Summary&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;ul&gt;
+&lt;li&gt;Exploitation of &lt;code&gt;10.6&lt;/code&gt; of &lt;code&gt;OpenSSH&lt;/code&gt; (&lt;code&gt;CVE-2026-123158&lt;/code&gt;).&lt;/li&gt;
+&lt;li&gt;Exploitation of unsecured &lt;code&gt;web&lt;/code&gt;-based credentials.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;Binary Replacing&lt;/code&gt; attack against the &lt;code&gt;xz&lt;/code&gt; command.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;Container Escape&lt;/code&gt; via &lt;code&gt;docker&lt;/code&gt; (&lt;code&gt;CVE-2026-41567&lt;/code&gt;)&lt;/li&gt;
+&lt;li&gt;Security recommendations to prevent and mitigate vulnerabilities on this machine.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+
+
+
+&lt;h4 id="skills-used"&gt;Skills Used&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;Port and service enumeration.&lt;/li&gt;
+&lt;li&gt;Use of basic GNU/Linux-based commands.&lt;/li&gt;
+&lt;li&gt;Exploiting an &lt;code&gt;Authentication Bypass&lt;/code&gt; via &lt;code&gt;SSH&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Locating &lt;code&gt;Unsecured credentials&lt;/code&gt; and decoding them using &lt;code&gt;base64&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Creating a &lt;code&gt;reverse shell&lt;/code&gt; written in &lt;code&gt;C&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Replacing the victim machine’s &lt;code&gt;XZ&lt;/code&gt; binary to gain &lt;code&gt;RCE&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4 id="tools-used"&gt;Tools Used&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;ping&lt;/li&gt;
+&lt;li&gt;Nmap&lt;/li&gt;
+&lt;li&gt;ssh&lt;/li&gt;
+&lt;li&gt;python3&lt;/li&gt;
+&lt;li&gt;gcc&lt;/li&gt;
+&lt;li&gt;tar&lt;/li&gt;
+&lt;li&gt;nc&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;h2 id="vulnerability-assesment-and-analysis"&gt;Vulnerability Assesment and Analysis&lt;/h2&gt;
+&lt;p&gt;The &lt;code&gt;HTB&lt;/code&gt; platform provides us with the target &lt;code&gt;IP&lt;/code&gt; address &lt;code&gt;10.129.192.159&lt;/code&gt;, which can be reached by connecting through the &lt;code&gt;VPN&lt;/code&gt; assigned to us by the platform.&lt;/p&gt;</description></item></channel></rss>
