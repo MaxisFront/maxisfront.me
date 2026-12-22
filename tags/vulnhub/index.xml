@@ -1,4 +1,49 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>VulnHub on MaxisFront</title><link>https://maxisfront.me/tags/vulnhub/</link><description>Recent content in VulnHub on MaxisFront</description><generator>Hugo</generator><language>en</language><lastBuildDate>Wed, 18 Nov 2026 00:00:00 -0600</lastBuildDate><atom:link href="https://maxisfront.me/tags/vulnhub/index.xml" rel="self" type="application/rss+xml"/><item><title>WriteUp: DC-2 | VulnHub</title><link>https://maxisfront.me/posts/writeup-dc-2-vulnhub/</link><pubDate>Wed, 25 Mar 2026 00:00:00 -0600</pubDate><guid>https://maxisfront.me/posts/writeup-dc-2-vulnhub/</guid><description>&lt;blockquote&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>VulnHub on MaxisFront</title><link>https://maxisfront.me/tags/vulnhub/</link><description>Recent content in VulnHub on MaxisFront</description><generator>Hugo</generator><language>en</language><lastBuildDate>Tue, 22 Dec 2026 00:00:00 -0600</lastBuildDate><atom:link href="https://maxisfront.me/tags/vulnhub/index.xml" rel="self" type="application/rss+xml"/><item><title>WriteUp: DC-3 | VulnHub</title><link>https://maxisfront.me/posts/writeup-dc-3-vulnhub/</link><pubDate>Tue, 22 Dec 2026 00:00:00 -0600</pubDate><guid>https://maxisfront.me/posts/writeup-dc-3-vulnhub/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;All rights reserved by &lt;strong&gt;Open Source Matters, Inc.&lt;/strong&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+
+
+
+
+ 
+
+
+&lt;div class="flash mb-3"&gt;
+ &lt;blockquote&gt;
+&lt;p&gt;Summary&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;Joomla! 3.7.0&lt;/code&gt; Vulnerability (&lt;code&gt;CVE-2017-8917&lt;/code&gt;).&lt;/li&gt;
+&lt;li&gt;Dump of the administrator user’s web credentials.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;RCE&lt;/code&gt; exploitation via &lt;code&gt;templates&lt;/code&gt; modification.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;use-after-free&lt;/code&gt; exploit via &lt;code&gt;eBPF&lt;/code&gt; (&lt;code&gt;CVE-2016-4557&lt;/code&gt;).&lt;/li&gt;
+&lt;li&gt;Security recommendations to prevent and mitigate vulnerabilities on this system.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+
+
+
+&lt;h4 id="skills-used"&gt;Skills Used&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;Port and service enumeration.&lt;/li&gt;
+&lt;li&gt;Use of basic GNU/Linux-based commands.&lt;/li&gt;
+&lt;li&gt;Automated exploitation of &lt;code&gt;SQLi&lt;/code&gt; (&lt;code&gt;based-error&lt;/code&gt;-based) using &lt;code&gt;python&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;Dictionary Attack&lt;/code&gt; against &lt;code&gt;bcrypt&lt;/code&gt; hashes.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;PHP&lt;/code&gt; code injection into &lt;code&gt;Joomla!&lt;/code&gt; templates to obtain a &lt;code&gt;reverse shell&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Enumeration of host technologies for subsequent privilege escalation.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4 id="tools-used"&gt;Tools Used&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;ping&lt;/li&gt;
+&lt;li&gt;Nmap&lt;/li&gt;
+&lt;li&gt;sudoedit&lt;/li&gt;
+&lt;li&gt;python3&lt;/li&gt;
+&lt;li&gt;john&lt;/li&gt;
+&lt;li&gt;wget&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;h2 id="vulnerability-assesment-and-analysis"&gt;Vulnerability Assesment and Analysis&lt;/h2&gt;
+&lt;p&gt;Using &lt;code&gt;Arp-Scan&lt;/code&gt;, we scan for devices by sending &lt;code&gt;ARP&lt;/code&gt; requests, hoping to detect active devices through their &lt;code&gt;ARP Reply&lt;/code&gt;s.&lt;/p&gt;</description></item><item><title>WriteUp: DC-2 | VulnHub</title><link>https://maxisfront.me/posts/writeup-dc-2-vulnhub/</link><pubDate>Wed, 25 Mar 2026 00:00:00 -0600</pubDate><guid>https://maxisfront.me/posts/writeup-dc-2-vulnhub/</guid><description>&lt;blockquote&gt;
 &lt;p&gt;All rights reserved to the WordPress organization&lt;/p&gt;
 &lt;/blockquote&gt;
 

@@ -1,4 +1,49 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>CMS on MaxisFront</title><link>https://maxisfront.me/es/tags/cms/</link><description>Recent content in CMS on MaxisFront</description><generator>Hugo</generator><language>es</language><lastBuildDate>Wed, 18 Nov 2026 00:00:00 -0600</lastBuildDate><atom:link href="https://maxisfront.me/es/tags/cms/index.xml" rel="self" type="application/rss+xml"/><item><title>WriteUp: DC-2 | VulnHub</title><link>https://maxisfront.me/es/posts/writeup-dc-2-vulnhub/</link><pubDate>Wed, 25 Mar 2026 00:00:00 -0600</pubDate><guid>https://maxisfront.me/es/posts/writeup-dc-2-vulnhub/</guid><description>&lt;blockquote&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>CMS on MaxisFront</title><link>https://maxisfront.me/es/tags/cms/</link><description>Recent content in CMS on MaxisFront</description><generator>Hugo</generator><language>es</language><lastBuildDate>Tue, 22 Dec 2026 00:00:00 -0600</lastBuildDate><atom:link href="https://maxisfront.me/es/tags/cms/index.xml" rel="self" type="application/rss+xml"/><item><title>WriteUp: DC-3 | VulnHub</title><link>https://maxisfront.me/es/posts/writeup-dc-3-vulnhub/</link><pubDate>Tue, 22 Dec 2026 00:00:00 -0600</pubDate><guid>https://maxisfront.me/es/posts/writeup-dc-3-vulnhub/</guid><description>&lt;blockquote&gt;
+&lt;p&gt;Todos los derechos reservados a la &lt;strong&gt;Open Source Matters, Inc.&lt;/strong&gt;.&lt;/p&gt;
+&lt;/blockquote&gt;
+
+
+
+
+ 
+
+
+&lt;div class="flash mb-3"&gt;
+ &lt;blockquote&gt;
+&lt;p&gt;Resumen&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;ul&gt;
+&lt;li&gt;Explotación de &lt;code&gt;Joomla! 3.7.0&lt;/code&gt; (&lt;code&gt;CVE-2017-8917&lt;/code&gt;).&lt;/li&gt;
+&lt;li&gt;Volcado de credenciales web del usuario administrador.&lt;/li&gt;
+&lt;li&gt;Aprovechamiento de &lt;code&gt;RCE&lt;/code&gt; a través de modificación de &lt;code&gt;templates&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Aprovechamiento de &lt;code&gt;use-after-free&lt;/code&gt; a través de &lt;code&gt;eBPF&lt;/code&gt; (&lt;code&gt;CVE-2016-4557&lt;/code&gt;).&lt;/li&gt;
+&lt;li&gt;Recomendaciones de seguridad para prevenir y mitigar las vulnerabilidades de esta máquina.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+
+
+
+&lt;h4 id="habilidades-empleadas"&gt;Habilidades Empleadas&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;Enumeración de puertos y servicios.&lt;/li&gt;
+&lt;li&gt;Uso de comandos básicos basados en GNU/Linux.&lt;/li&gt;
+&lt;li&gt;Explotación automatizada de &lt;code&gt;SQLi&lt;/code&gt; de tipo &lt;code&gt;based-error&lt;/code&gt; mediante &lt;code&gt;python&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Ejecución de &lt;code&gt;Dictionary Attack&lt;/code&gt; frente a hashes &lt;code&gt;bcrypt&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Inyección de código &lt;code&gt;PHP&lt;/code&gt; en plantillas de &lt;code&gt;Joomla!&lt;/code&gt; para obtención de una &lt;code&gt;reverse shell&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;Enumeración de tecnologías del host para una posterior escalada de privilegios.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4 id="herramientas-utilizadas"&gt;Herramientas Utilizadas&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;ping&lt;/li&gt;
+&lt;li&gt;Nmap&lt;/li&gt;
+&lt;li&gt;sudoedit&lt;/li&gt;
+&lt;li&gt;python3&lt;/li&gt;
+&lt;li&gt;john&lt;/li&gt;
+&lt;li&gt;wget&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;h2 id="escaneo-y-análisis-de-vulnerabilidades"&gt;Escaneo y Análisis de Vulnerabilidades&lt;/h2&gt;
+&lt;p&gt;Mediante &lt;code&gt;Arp-Scan&lt;/code&gt; realizamos un escaneo de dispositivos enviando solicitudes &lt;code&gt;ARP&lt;/code&gt;, esperando detectar equipos activos mediante su &lt;code&gt;ARP Reply&lt;/code&gt;.&lt;/p&gt;</description></item><item><title>WriteUp: DC-2 | VulnHub</title><link>https://maxisfront.me/es/posts/writeup-dc-2-vulnhub/</link><pubDate>Wed, 25 Mar 2026 00:00:00 -0600</pubDate><guid>https://maxisfront.me/es/posts/writeup-dc-2-vulnhub/</guid><description>&lt;blockquote&gt;
 &lt;p&gt;Todos los derechos reservados a la organización WordPress&lt;/p&gt;
 &lt;/blockquote&gt;
 
