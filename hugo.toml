@@ -27,6 +27,8 @@ enableGitInfo = true
   showShareButtons = true
   googleAnalyticsID = "G-EY36TLSMFS"  # Google Analytics 4 ID
   customCSS = ["css/custom_properties.css"] # Insertar custom CSS
+  faviconPng = "favicon.png"
+  faviconIco = "favicon.png"
 
   # Sidebar modules - order determines display order
   # Available: recentPosts, tags, categories, archive, links (+ custom partials)
@@ -49,7 +51,6 @@ enableGitInfo = true
     github = "MaxisFront"
     x = "MaxisFront"
 
-  faviconPng = "favicon.png"
   
 [languages]
   [languages.es]
