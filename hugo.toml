@@ -1,6 +1,7 @@
 baseURL = "https://maxisfront.me"
-languageCode = "es"
 title = "MaxisFront"
+languageCode = "es"
+defaultContentLanguage = "en"
 
 timeZone = "America/Mexico_City"
 enableRobotsTXT = true
@@ -130,6 +131,3 @@ enableGitInfo = true
 
 [frontmatter]
     lastmod = ["lastmod", "date"]
-  defaultContentLanguage = "es"
-  defaultContentLanguageInSubdir = true
-
