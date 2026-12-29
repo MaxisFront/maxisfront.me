@@ -13,7 +13,6 @@ enableGitInfo = true
 
 # Crucial para que el módulo Archive funcione
 [taxonomies]
-  archive = "archives"
   tag = "tags"
 
 [params]
@@ -40,9 +39,6 @@ enableGitInfo = true
 
   [[params.sidebarModules]]
     partial = "tags"
-
-  [[params.sidebarModules]]
-    partial = "archive"
 
   [[params.sidebarModules]]
     partial = "toc" # Habilitar la Table of Content
@@ -132,3 +128,15 @@ enableGitInfo = true
 
 [frontmatter]
     lastmod = ["lastmod", "date"]
+
+[outputs]
+  taxonomy = ["html"]
+  term = ["html"]
+
+[[cascade]]
+  [cascade.params]
+    noindex = true
+  [cascade.sitemap]
+    disable = true
+  [cascade.target]
+    kind = "{taxonomy,term}"

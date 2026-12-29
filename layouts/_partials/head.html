@@ -89,6 +89,8 @@
 <meta name="twitter:site" content="@{{ . }}">
 {{- end -}}
 
+{{ if .Params.noindex }}<meta name="robots" content="noindex, follow">{{ end }}
+
 <!-- Canonical URL -->
 <link rel="canonical" href="{{ .Permalink }}">
 
@@ -99,7 +101,7 @@
 
 <!-- Alternate Languages -->
 {{- if .IsTranslated -}}
-{{- range .Translations -}}
+{{- range .AllTranslations -}}
 <link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Permalink }}">
 {{- end -}}
 {{- end -}}
